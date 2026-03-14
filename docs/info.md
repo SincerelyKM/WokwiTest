@@ -9,11 +9,10 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This works with two AND gates connected to input 0 and 1, the next one is connected to 2 and 3. These two are connected to a XNOR GATE which is connected to output 1 
 
 ## How to test
-
-Explain how to use your project
+This reads by pressing the play button in the simulation
 
 ## External hardware
 
